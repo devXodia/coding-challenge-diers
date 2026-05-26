@@ -1,0 +1,14 @@
+<div [class]="customClass()" class=" bg-white flex flex-col relative p-4">
+  <div
+    class="settings-border bg-gray-300 w-[30px] h-[30px] rounded-md shadow-md flex justify-center items-center top-2 right-2 absolute"
+  >
+    <img class="w-[20px] h-[20px]" src="settings_s.svg" />
+  </div>
+
+  <div class="gap-2 flex text-lg font-semibold">
+    <ng-content select="img"></ng-content>
+    <ng-content select="title">{{ title() }}</ng-content>
+  </div>
+
+  <ng-container *ngTemplateOutlet="templateRef()"></ng-container>
+</div>
